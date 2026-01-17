@@ -22,10 +22,10 @@ const About = () => {
                 <div className="container">
                     <div className="banner-content-about">
                         <h1>
-                            We’re Not Just <br /> Another Dating App
+                            We're Not Just <br /> Another Dating App
                         </h1>
 
-                        <p>We’re built for people who want something real.</p>
+                        <p>We're built for people who want something real.</p>
 
                         <div className="banner-buttons-about">
                             <a href="#" className="gradient-btn">
@@ -63,7 +63,7 @@ const About = () => {
                                 safer, more intentional. A place where conversations actually mean
                                 something, and where people show up with honesty, not pressure.
                                 <br /><br />
-                                Swipe Singles is for anyone who’s tired of the usual noise from dating
+                                Swipe Singles is for anyone who's tired of the usual noise from dating
                                 apps. If you care more about the chemistry than the algorithm, more
                                 about values than perfect photos, and more about finding someone who
                                 truly gets you.
@@ -80,26 +80,26 @@ const About = () => {
                         <h2>What We Believe</h2>
                         <p>We believe dating should feel human again.</p>
 
-                        <p>That chemistry isn’t built through algorithms alone-
-                            it’s built through honesty, laughter, and shared values.</p>
+                        <p>That chemistry isn't built through algorithms alone-
+                            it's built through honesty, laughter, and shared values.</p>
 
                         <p>Swipe Singless is more than just another app.
-                            It’s a quiet space in a loud digital world-
+                            It's a quiet space in a loud digital world-
                             made for people who still believe that something meaningful
                             can start with a single swipe.</p>
                     </div>
                 </div>
             </section>
-            {/* HOW WE’RE DIFFERENT */}
+            {/* HOW WE'RE DIFFERENT */}
             <section className="how-section about-how-different">
                 <div className="container">
 
                     {/* Section header */}
                     <div className="how-header">
-                        <h2>How We’re Different</h2>
+                        <h2>How We're Different</h2>
                         <p>
-                            We don’t chase numbers or endless matches. We care about quality
-                            connections — the kind that actually last.
+                            We don't chase numbers or endless matches. We care about quality
+                            connections - the kind that actually last.
                         </p>
                     </div>
 
@@ -154,7 +154,7 @@ const About = () => {
                                 />
                             </div>
                             <h4>Privacy-first experience</h4>
-                            <p>You’re always in control of your visibility and data.</p>
+                            <p>You're always in control of your visibility and data.</p>
                         </div>
 
                     </div>
@@ -169,7 +169,7 @@ const About = () => {
 
                         <div className="stats-box box-authenticity">
                             <h3>Authenticity</h3>
-                            <p>Be yourself — because real stories start with real people.</p>
+                            <p>Be yourself - because real stories start with real people.</p>
                         </div>
 
                         <div className="stats-box box-respect">

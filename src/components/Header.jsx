@@ -46,7 +46,7 @@ const Header = () => {
                 </span>
                 <ul className="dropdown-menu">
                   <li><Link to="/blog/">Blogs</Link></li>
-                  <li><Link to="/insights">Insights</Link></li>
+                  <li><Link to="/insights/">Insights</Link></li>
                   <li><Link to="/faq/">FAQs</Link></li>
                 </ul>
               </li>
