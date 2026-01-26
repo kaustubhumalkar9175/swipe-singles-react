@@ -4,6 +4,7 @@ import { faqData } from "../data/faqData";
 import "../styles/faq.css";
 import Footer from "../components/Footer";
 
+
 const FAQ = () => {
     const [search, setSearch] = useState("");
     const [active, setActive] = useState(null);

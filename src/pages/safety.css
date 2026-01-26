@@ -233,6 +233,7 @@
         font-size: 15px;
     }
 }
+
 /* =========================
    SAFETY RULES SECTION
 ========================= */
@@ -329,4 +330,416 @@
     .rule-item {
         font-size: 15px;
     }
+}
+
+/* =========================
+   RED FLAGS SECTION
+========================= */
+
+.redflags-section {
+    background: linear-gradient(135deg, #ea365f, #ef4a3b);
+    padding: 120px 0;
+    color: #fff;
+    text-align: center;
+    padding-bottom: 3rem;
+}
+
+.rf-title {
+    font-size: 42px;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+.rf-subtitle {
+    font-size: 18px;
+    opacity: 0.9;
+    margin-bottom: 60px;
+}
+
+/* Grid */
+.rf-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    max-width: 850px;
+    margin: auto;
+    margin-bottom: 40px;
+}
+
+.rf-grid p {
+    font-size: 16px;
+    margin: 0;
+    opacity: 0.95;
+}
+
+/* Card */
+.rf-item {
+    background: rgba(255, 255, 255, 0.12);
+    border-radius: 14px;
+    padding: 20px 20px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    backdrop-filter: blur(5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+}
+
+.rf-icon {
+    font-size: 22px;
+    background: #fff;
+    color: #ef4a3b;
+    width: 42px;
+    height: 42px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.rf-item p {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+/* Full width last item */
+.rf-item-wide {
+    grid-column: span 2;
+}
+
+/* Footer text */
+.rf-footer {
+    margin-top: 20px;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+    .rf-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .rf-item-wide {
+        grid-column: span 1;
+    }
+
+    .rf-title {
+        font-size: 30px;
+    }
+
+    .rf-subtitle {
+        font-size: 15px;
+    }
+}
+
+/* =========================
+   MEETING IN REAL LIFE
+========================= */
+
+.meet-real-section {
+    background: #fff;
+    padding: 3rem 0;
+}
+
+.meet-real-box {
+    background: #f06062;
+    border-radius: 20px;
+    padding: 60px 50px;
+    max-width: 900px;
+    margin: auto;
+    text-align: center;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.08);
+}
+
+.meet-real-box h2 {
+    font-size: 42px;
+    font-weight: 800;
+    margin-bottom: 10px;
+    color: #fff;
+}
+
+.meet-subtitle {
+    font-size: 18px;
+    margin-bottom: 50px;
+    color: #fff;
+}
+
+/* Checklist layout */
+.meet-list {
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    max-width: 700px;
+    margin: 0 auto 40px;
+}
+
+.meet-col p {
+    font-size: 18px;
+    margin: 15px 0;
+    font-weight: 500;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Green check icon */
+.icon-check {
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: #2ecc71;
+    color: #fff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    flex-shrink: 0;
+}
+
+/* Footer line */
+.meet-footer {
+    margin-top: 10px;
+    font-size: 20px;
+    font-weight: 600;
+    color: #fff;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+    .meet-real-box {
+        padding: 50px 25px;
+    }
+
+    .meet-real-box h2 {
+        font-size: 30px;
+    }
+
+    .meet-subtitle {
+        font-size: 15px;
+    }
+
+    .meet-list {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .meet-col p {
+        font-size: 15px;
+    }
+}
+
+/* =========================
+   OUR COMMITMENT
+========================= */
+
+.commitment-section {
+    background: linear-gradient(135deg, #ea365f, #ef4a3b);
+    padding: 120px 0;
+    padding-bottom: 3rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.commitment-box {
+    background: #f06062;
+    color: #fff;
+    padding: 60px 50px;
+    border-radius: 22px;
+    max-width: 850px;
+    margin: auto;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.18);
+}
+
+.commitment-box h2 {
+    font-size: 42px;
+    font-weight: 800;
+    margin-bottom: 25px;
+}
+
+.commitment-box p {
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 15px;
+    opacity: 0.95;
+}
+
+.commitment-lead {
+    font-size: 20px;
+    font-weight: 500;
+    margin-bottom: 15px;
+    opacity: 0.95;
+}
+
+.commitment-text {
+    font-size: 18px;
+    line-height: 1.7;
+    opacity: 0.95;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+    .commitment-section {
+        padding: 80px 0;
+    }
+
+    .commitment-box {
+        padding: 50px 25px;
+    }
+
+    .commitment-box h2 {
+        font-size: 30px;
+    }
+
+    .commitment-lead {
+        font-size: 16px;
+    }
+
+    .commitment-text {
+        font-size: 15px;
+    }
+}
+
+/* =========================
+   HELP & SUPPORT SECTION
+========================= */
+
+.help-support-section {
+  padding: 3rem 0;
+  background: #fff;
+  padding-bottom:3rem;
+}
+
+.help-support-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 80px;
+}
+
+/* LEFT CONTENT */
+.help-content {
+  max-width: 520px;
+}
+
+.help-content h2 {
+  font-size: 42px;
+  font-weight: 800;
+  color: #111;
+  margin-bottom: 12px;
+}
+
+.help-content p {
+  font-size: 17px;
+  color: #444;
+  margin-bottom: 22px;
+  line-height: 1.6;
+}
+
+/* LIST */
+.help-list {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 28px;
+}
+
+.help-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 16px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.help-list li::before {
+  content: "✔";
+  color: #7b5cff;
+  font-weight: 700;
+  margin-top: 2px;
+}
+
+/* BUTTONS */
+.cta-buttons {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 18px;
+}
+
+/* APP ICONS */
+.app-icons {
+  display: flex;
+  gap: 15px;
+}
+
+.download-icon {
+  width: 170px;
+}
+
+/* RIGHT IMAGE */
+.help-image {
+  max-width: 520px;
+}
+
+.help-image img {
+  width: 100%;
+  border-radius: 18px;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.18);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 991px) {
+  .help-support-wrap {
+    flex-direction: column;
+    text-align: center;
+    gap: 50px;
+  }
+
+  .help-content {
+    max-width: 100%;
+  }
+
+  .help-list {
+    text-align: left;
+    max-width: 420px;
+    margin: 0 auto 28px;
+  }
+
+  .cta-buttons,
+  .app-icons {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 576px) {
+  .help-content h2 {
+    font-size: 28px;
+  }
+
+  .help-content p {
+    font-size: 15px;
+  }
+
+  .download-icon {
+    height: 38px;
+  }
 }

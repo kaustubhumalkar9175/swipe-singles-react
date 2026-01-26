@@ -1,11 +1,15 @@
 import { useEffect, useState } from "react";
-import { Link } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import "./header.css";
 
 import logoLight from "../assets/swipe-singles-light-logo.png";
 import logoDark from "../assets/swipe-singles-dark-logo.png";
 
 const Header = () => {
+  const location = useLocation();
+  const lightLogoOnlyPages = ["/faq/"];
+  const isLightOnlyPage = lightLogoOnlyPages.includes(location.pathname);
+
   const [scrolled, setScrolled] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
 
@@ -26,11 +30,18 @@ const Header = () => {
           <div className="ss-logo">
             <Link to="/">
               <img
-                src={scrolled ? logoLight : logoDark}
+                src={
+                  isLightOnlyPage
+                    ? logoLight
+                    : scrolled
+                      ? logoLight
+                      : logoDark
+                }
                 alt="Swipe Singles"
               />
             </Link>
           </div>
+
 
           {/* NAVIGATION */}
           <nav className={`ss-navigation ${menuOpen ? "active" : ""}`}>

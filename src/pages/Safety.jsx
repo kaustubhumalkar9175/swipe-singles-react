@@ -3,6 +3,10 @@ import Header from "../components/Header";
 import "./safety.css";
 
 import whyImg from "../assets/safety.webp";
+import googlePlay from "../assets/google-Play.gif";
+import appStore from "../assets/app-store-black.gif";
+import helpImg from "../assets/need-helpwere-here.jpg";
+
 
 const Safety = () => {
     return (
@@ -136,9 +140,153 @@ const Safety = () => {
 
                         <div class="rules-grid">
                             <div class="rule-item">Trust your instincts</div>
-                            <div class="rule-item">Share personal details only when you’re ready</div>
+                            <div class="rule-item">Share personal details only when you're ready</div>
                             <div class="rule-item">Move at your own pace</div>
                             <div class="rule-item">Keep conversations on the app until you feel secure</div>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+
+            <section className="redflags-section">
+                <div className="container">
+
+                    <h2 className="rf-title">Red Flags to Watch Out For</h2>
+                    <p className="rf-subtitle">
+                        If you notice any of these, report the profile right away:
+                    </p>
+
+                    <div className="rf-grid">
+
+                        <div className="rf-item">
+                            <span className="rf-icon">💰</span>
+                            <p>Asking for money or gifts</p>
+                        </div>
+
+                        <div className="rf-item">
+                            <span className="rf-icon">⚠️</span>
+                            <p>Pushing for quick meetups</p>
+                        </div>
+
+                        <div className="rf-item">
+                            <span className="rf-icon">❓</span>
+                            <p>Avoiding basic questions</p>
+                        </div>
+
+                        <div className="rf-item">
+                            <span className="rf-icon">🔗</span>
+                            <p>Links to “other apps” or “private sites”</p>
+                        </div>
+
+                        <div className="rf-item rf-item-wide">
+                            <span className="rf-icon">🚩</span>
+                            <p>Inconsistent stories or odd behavior</p>
+                        </div>
+
+                    </div>
+
+                    <p className="rf-footer">If it feels off, it probably is.</p>
+
+                </div>
+            </section>
+
+            <section className="meet-real-section">
+                <div className="container">
+                    <div className="meet-real-box">
+
+                        <h2>Meeting in Real Life</h2>
+                        <p className="meet-subtitle">
+                            A quick checklist before you meet someone:
+                        </p>
+
+                        <div className="meet-list">
+
+                            <div className="meet-col">
+                                <p>
+                                    <span className="icon-check">✔</span>
+                                    Choose a public place
+                                </p>
+                                <p>
+                                    <span className="icon-check">✔</span>
+                                    Share your plan with a friend
+                                </p>
+                            </div>
+
+                            <div className="meet-col">
+                                <p>
+                                    <span className="icon-check">✔</span>
+                                    Arrange your own ride
+                                </p>
+                                <p>
+                                    <span className="icon-check">✔</span>
+                                    Leave if something doesn't feel right
+                                </p>
+                            </div>
+
+                        </div>
+
+                        <p className="meet-footer">
+                            You control the pace. You control the vibe.
+                        </p>
+
+                    </div>
+                </div>
+            </section>
+
+            <section className="commitment-section">
+                <div className="container">
+                    <div className="commitment-box">
+                        <h2>Our Commitment to You</h2>
+
+                        <p className="commitment-lead">
+                            Swipe Singles is built on trust, respect, and real connection.
+                        </p>
+
+                        <p className="commitment-text">
+                            We protect your data, monitor the platform, and respond to issues fast —
+                            because your safety isn't optional. It's part of who we are.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <section className="help-support-section">
+                <div className="container">
+                    <div className="help-support-wrap">
+
+                        {/* LEFT CONTENT */}
+                        <div className="help-content">
+                            <h2>Need Help? We’re Here.</h2>
+
+                            <p className="help-subtext">
+                                If you ever feel uncomfortable or see something suspicious, reach out.
+                            </p>
+
+                            <ul className="help-list">
+                                <li><strong>Support:</strong> support@swipesingle.com</li>
+                                <li><strong>In-App Safety Tools:</strong> Block, report, hide profile</li>
+                                <li><strong>Response:</strong> Fast review by our safety team</li>
+                            </ul>
+
+                            <div className="cta-buttons">
+                                <a href="https://play.google.com/store/apps/details?id=com.twinemain.app" className="cta-btn primary-btn">
+                                    Download App
+                                </a>
+                                <a href="/support" className="cta-btn outline-btn">
+                                    Learn More
+                                </a>
+                            </div>
+
+                            <div className="app-icons">
+                                <img src={googlePlay} alt="Google Play" className="download-icon" />
+                                <img src={appStore} alt="App Store" className="download-icon" />
+                            </div>
+                        </div>
+
+                        {/* RIGHT IMAGE */}
+                        <div className="help-image">
+                            <img src={helpImg} alt="Swipe Singles Support" />
                         </div>
 
                     </div>

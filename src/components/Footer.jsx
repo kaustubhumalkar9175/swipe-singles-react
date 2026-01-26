@@ -77,11 +77,11 @@ const Footer = () => {
           <p>© 2026 Swipe Singles</p>
 
           <ul>
-            <li><Link to="/privacy-policy">Privacy Policy</Link></li>
-            <li><Link to="/terms">Terms & Conditions</Link></li>
-            <li><Link to="/contact">Contact Us</Link></li>
+            <li><Link to="/privacy-policy/">Privacy Policy</Link></li>
+            <li><Link to="/terms/">Terms & Conditions</Link></li>
+            <li><Link to="/support/">Contact Us</Link></li>
             <li>
-              <Link to="/child-safety">
+              <Link to="/child-safety/">
                 Child Safety Standards Policy
               </Link>
             </li>
